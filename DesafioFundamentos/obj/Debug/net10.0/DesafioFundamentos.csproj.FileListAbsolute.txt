@@ -1,0 +1,14 @@
+C:\fdnd-M1-LP_SistemaEstacionamento\DesafioFundamentos\obj\Debug\net10.0\DesafioFundamentos.GeneratedMSBuildEditorConfig.editorconfig
+C:\fdnd-M1-LP_SistemaEstacionamento\DesafioFundamentos\obj\Debug\net10.0\DesafioFundamentos.AssemblyInfoInputs.cache
+C:\fdnd-M1-LP_SistemaEstacionamento\DesafioFundamentos\obj\Debug\net10.0\DesafioFundamentos.AssemblyInfo.cs
+C:\fdnd-M1-LP_SistemaEstacionamento\DesafioFundamentos\obj\Debug\net10.0\DesafioFundamentos.csproj.CoreCompileInputs.cache
+C:\fdnd-M1-LP_SistemaEstacionamento\DesafioFundamentos\bin\Debug\net10.0\DesafioFundamentos.exe
+C:\fdnd-M1-LP_SistemaEstacionamento\DesafioFundamentos\bin\Debug\net10.0\DesafioFundamentos.deps.json
+C:\fdnd-M1-LP_SistemaEstacionamento\DesafioFundamentos\bin\Debug\net10.0\DesafioFundamentos.runtimeconfig.json
+C:\fdnd-M1-LP_SistemaEstacionamento\DesafioFundamentos\bin\Debug\net10.0\DesafioFundamentos.dll
+C:\fdnd-M1-LP_SistemaEstacionamento\DesafioFundamentos\bin\Debug\net10.0\DesafioFundamentos.pdb
+C:\fdnd-M1-LP_SistemaEstacionamento\DesafioFundamentos\obj\Debug\net10.0\DesafioFundamentos.dll
+C:\fdnd-M1-LP_SistemaEstacionamento\DesafioFundamentos\obj\Debug\net10.0\refint\DesafioFundamentos.dll
+C:\fdnd-M1-LP_SistemaEstacionamento\DesafioFundamentos\obj\Debug\net10.0\DesafioFundamentos.pdb
+C:\fdnd-M1-LP_SistemaEstacionamento\DesafioFundamentos\obj\Debug\net10.0\DesafioFundamentos.genruntimeconfig.cache
+C:\fdnd-M1-LP_SistemaEstacionamento\DesafioFundamentos\obj\Debug\net10.0\ref\DesafioFundamentos.dll
